@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notbook — AI Belleği</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">🧠</span>
+      <div>
+        <h1>Notbook</h1>
+        <p class="subtitle">AI Bellek Deposu</p>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <input id="searchInput" type="text" placeholder="Bellekte ara..." autocomplete="off">
+    </div>
+
+    <div class="filter-wrap">
+      <select id="categoryFilter">
+        <option value="">Tüm kategoriler</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="grid" class="grid"></main>
+
+  <p id="emptyState" class="empty-state" hidden>Henüz hiç kayıt yok. Sağ alttaki + butonuyla ekle.</p>
+
+  <button id="addBtn" class="fab" title="Yeni kayıt ekle">+</button>
+
+  <div id="modalOverlay" class="modal-overlay" hidden>
+    <div class="modal">
+      <h2 id="modalTitle">Yeni Bellek Kaydı</h2>
+      <input id="fieldTitle" type="text" placeholder="Başlık">
+      <textarea id="fieldContent" placeholder="İçerik" rows="6"></textarea>
+      <input id="fieldTags" type="text" placeholder="Etiketler (virgülle ayır)">
+      <input id="fieldCategory" type="text" placeholder="Kategori (ör: proje, kişi, fikir)">
+      <div class="modal-actions">
+        <button id="cancelBtn" class="btn btn-ghost">Vazgeç</button>
+        <button id="saveBtn" class="btn btn-primary">Kaydet</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

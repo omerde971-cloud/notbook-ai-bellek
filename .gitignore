@@ -1,0 +1,18 @@
+# Kişisel veriler - asla paylaşılmamalı
+memory.db
+kayitlar/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Ortam değişkenleri / gizli anahtarlar
+.env
+*.key
+*.pem
+
+# Log dosyaları
+*.log
